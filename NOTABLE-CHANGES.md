@@ -8,4 +8,5 @@ Recording changes from the Gemini Recipe System so far
 * GeneralDataRecord and AstroDataRecord unified under a DataObjectRecord type of input record.
   * I didn't want to obviate the AstroDataRecord entirely because of it's intimate use elsewhere
     but it should be possible to simply use the GeneralDataRecords. 
- 
+* SETREF data type for loading arbitrary types of dataset
+  * added suggested_data_class member to types
